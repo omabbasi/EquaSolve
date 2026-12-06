@@ -14,7 +14,7 @@ One file. Download it, double-click it, and it runs — no installation, no inte
 [![Live demo](https://img.shields.io/badge/demo-omabbasi.github.io%2FEquaSolve-orange)](https://omabbasi.github.io/EquaSolve/)
 
 Published in the *International Journal of Thermodynamics*, **29(4), 325–338 (2026)** — [doi:10.5541/ijot.1978096](https://doi.org/10.5541/ijot.1978096).
-The issue goes online on **1 December 2026**, and the DOI begins resolving then.
+Published online on **1 December 2026**.
 
 EquaSolve is a self-contained HTML/JavaScript application that solves systems of nonlinear algebraic equations, ordinary differential equations (ODEs), parametric sweeps, optimization problems, regression fits, and sensitivity / uncertainty analyses — all from a single HTML file that runs in any modern web browser. No installation, no compilation, no internet connection at runtime.
 
@@ -128,8 +128,7 @@ If you use EquaSolve in academic work, please cite:
 > *International Journal of Thermodynamics*, 29(4), 325–338.
 > https://doi.org/10.5541/ijot.1978096
 
-The article is final and paginated. The issue goes online on 1 December 2026, and the DOI
-begins resolving then — until that date it returns a not-found page, which is expected.
+The article was published online on 1 December 2026.
 
 BibTeX:
 
@@ -144,6 +143,7 @@ BibTeX:
   number  = {4},
   pages   = {325--338},
   year    = {2026},
+  month   = dec,
   issn    = {1301-9724},
   doi     = {10.5541/ijot.1978096},
   url     = {https://doi.org/10.5541/ijot.1978096}

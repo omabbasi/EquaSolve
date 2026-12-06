@@ -7,8 +7,8 @@ HTML file** — no build step, no dependencies, no server. Open the release at t
 root (currently `EquaSolve_V1_3_135.html`) in a browser and it runs. Author: Dr. Omar Al-Abbasi, Mechanical Engineering, University of
 Bahrain. The accompanying paper is published in the *International Journal of
 Thermodynamics*, **Vol. 29 (No. 4), pp. 325–338, 2026**, `doi:10.5541/ijot.1978096`.
-Cite it with volume, issue and pages. The issue goes online on **1 December 2026**, so the
-DOI returns not-found before that date — that is expected, not a broken link.
+Cite it with volume, issue and pages. It was published online on **1 December 2026**, and
+the DOI resolves to the article on DergiPark.
 
 **The paper's results were computed with `v1.3.100`** (Zenodo version DOI
 `10.5281/zenodo.22278668`) — confirmed by the author, 8 Sep 2026. That is the build to
@@ -24,9 +24,12 @@ re-open this.
 assigned Vol. 29 (No. 4), pp. 325–338, 2026, published online 1 December 2026. Those
 details were applied in all three places — the citation block in `README.md` (prose +
 BibTeX), `preferred-citation` in `CITATION.cff` (its `notes` field dropped), and the
-Citation card on the About page, which shipped as v1.3.115. Nothing further is pending
-except the DOI itself, which stays not-found until 1 December 2026; there is no Crossref
-record before then either, so do not treat the 404 as an error.
+Citation card on the About page, which shipped as v1.3.115.
+
+**Done, 6 Dec 2026:** the paper went online on 1 December 2026. The DOI now resolves, and
+Crossref holds the record with the same volume, issue and pages. The pre-publication notes
+in `README.md` were replaced with the publication date, and the BibTeX entry gained
+`month = dec` to match `CITATION.cff`. Nothing about the paper's citation is pending.
 
 ## How development actually happens
 
